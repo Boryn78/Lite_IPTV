@@ -783,6 +783,9 @@ https://stream-msk-12.ott.tricolor.tv:443/dtv/id389_MSKSG-PVR-1--Zhara/03/plst.m
 #EXTINF:-1 tvg-name="CLASSIC MUSIC" tvg-logo="https://kino.tricolor.tv/upload/iblock/a0f/mp587afre2j7hfjqv9t2r0bhxa1io7nh.webp" group-title="🎵 МУЗЫКА", CLASSIC MUSIC
 #EXTGRP:🎵 МУЗЫКА
 https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Classic_Music_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5NjQyODQ0NywiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk1ODIzNjQ3LCJzZXNzaW9uX2lkIjoiNzk0YjMzMzRkZjc3MWFlNWNmODRkMWZkM2FhYzBhMTciLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.XTgbqRXmGzwAxsWd-Fm1rSWoz1PHIc6ONwuGT8fqSpk
+#EXTINF:-1 tvg-name="Жар Птица" tvg-id="zhar-ptica" tvg-logo="https://epg.iptvx.one/picons/zhar-ptica.png" group-title="🎵 МУЗЫКА", ЖАР ПТИЦА
+#EXTGRP:🎵 МУЗЫКА
+https://bl.rutube.ru/livestream/c93be53cba8a4ba6ac311b395a00f4d5/index.m3u8?s=7UwCzNweNi19AJfsiCJQhA&e=2093087723&scheme=https
 #EXTINF:-1 tvg-name="ICONCERTS" tvg-logo="https://iptvx.one/picons/iconcerts.png" group-title="🎵 МУЗЫКА", ICONCERTS (Torrent TV)
 #EXTGRP:🎵 МУЗЫКА
 http://127.0.0.1:6878/ace/getstream?id=f0757d4131090cf4b0652e9a427c350c651e597a
