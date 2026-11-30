@@ -2012,6 +2012,30 @@ https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Kinozal_31.m
 #EXTINF:-1 tvg-id="zal-37-tricolor" tvg-name="Зал 31" tvg-logo="https://epg.iptvx.one/picons/zal-37-tricolor.png" group-title="🎞️ КИНОЗАЛЫ", АГЕНТ ОСОБОГО НАЗНАЧЕНИЯ
 #EXTGRP:🎞️ КИНОЗАЛЫ
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Kinozal37.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5NjQyODQ0NywiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk1ODIzNjQ3LCJzZXNzaW9uX2lkIjoiNzk0YjMzMzRkZjc3MWFlNWNmODRkMWZkM2FhYzBhMTciLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.XTgbqRXmGzwAxsWd-Fm1rSWoz1PHIc6ONwuGT8fqSpk
+#EXTINF:-1 tvg-name="Кино и Жизнь" tvg-id="kino-i-zhizn" tvg-logo="https://epg.iptvx.one/picons/kino-i-zhizn.png" group-title="🎞️ КИНОЗАЛЫ", КИНО И ЖИЗНЬ
+#EXTGRP:🎞️ КИНОЗАЛЫ
+https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=YNZZagwMZs1zUlkJ_Hb7nA&e=2091270838&scheme=https
+#EXTINF:-1 tvg-name="Кинолаффка" tvg-id="kinolaffka" tvg-logo="https://epg.iptvx.one/picons/kinolaffka.png" group-title="🎞️ КИНОЗАЛЫ", КИНОЛАФФКА
+#EXTGRP:🎞️ КИНОЗАЛЫ
+https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=IBP61BYuuDLdM4bq0ZUokg&e=2091270837&scheme=https
+#EXTINF:-1 tvg-name="Киножелезо" tvg-id="kinozelezo" tvg-logo="https://epg.iptvx.one/picons/kinozelezo.png" group-title="🎞️ КИНОЗАЛЫ", КИНОЖЕЛЕЗО
+#EXTGRP:🎞️ КИНОЗАЛЫ
+https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=IBP61BYuuDLdM4bq0ZUokg&e=2091270837&scheme=https
+#EXTINF:-1 tvg-name="Epic Media Plus" tvg-id="epic-media-plus" tvg-logo="https://epg.iptvx.one/picons/epic-media-plus.png" group-title="🎞️ КИНОЗАЛЫ", EPIC MEDIA PLUS
+#EXTGRP:🎞️ КИНОЗАЛЫ
+https://bl.rutube.ru/livestream/0ed0696149c131d3a7349372d730d4e6/index.m3u8?s=T7kmO0gSrN990Edr4CwVNQ&e=2095896383&scheme=https
+#EXTINF:-1 tvg-name="Epic Media Love" tvg-id="epic-media-love" tvg-logo="https://epg.iptvx.one/picons/epic-media-love.png" group-title="🎞️ КИНОЗАЛЫ", EPIC MEDIA LOVE
+#EXTGRP:🎞️ КИНОЗАЛЫ
+https://bl.rutube.ru/livestream/21f3993ed8291b70208aa06c982c731f/index.m3u8?s=DpoFy3rd67_a3_Fhhcy8SQ&e=2095896383&scheme=https
+#EXTINF:-1 tvg-name="Детективы КД" tvg-id="detekt-kd" tvg-logo="https://epg.iptvx.one/picons/detekt-kd.png" group-title="🎞️ КИНОЗАЛЫ", ДЕТЕКТИВЫ КАЖДЫЙ ДЕНЬ
+#EXTGRP:🎞️ КИНОЗАЛЫ
+https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=kRMnWT3L1BYMHuLVb8w1sQ&e=2091270838&scheme=https
+#EXTINF:-1 tvg-name="Тайна" tvg-id="tayna" tvg-logo="https://epg.iptvx.one/picons/tayna.png" group-title="📽️ group-title="🎞️ КИНОЗАЛЫ", ТАЙНА
+#EXTGRP:🎞️ КИНОЗАЛЫ
+https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=5N-OM0YnnmK6tt_8r8_eQg&e=2095896367&scheme=https
+#EXTINF:-1 tvg-name="Фильмач" tvg-id="" tvg-logo="https://epg.iptvx" group-title="🎞️ КИНОЗАЛЫ", ФИЛЬМАЧ
+#EXTGRP:🎞️ КИНОЗАЛЫ
+https://bl.rutube.ru/livestream/300560a65014ec501a25b1f79df9ad90/index.m3u8?s=RDiNyklcQOhweELmTxa0lg&e=2095896382&scheme=https
 #EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="Якутия 24" tvg-name="ЯКУТИЯ 24" tvg-logo="https://karnei4.github.io/convert/logo-z/ec13e06757f6238f6924b6427913b4e5.png" group-title="🗺️ РЕГИОНАЛЬНЫЕ", ЯКУТИЯ 24
 #EXTGRP:🗺️ РЕГИОНАЛЬНЫЕ
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
@@ -2632,24 +2656,3 @@ https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Telecafe.m3u
 #EXTINF:-1 tvg-name="Kinojam 3 HD" tvg-id="kinojam3" tvg-logo="https://epg.iptvx.one/picons/kinojam3.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", KINOJAM 3 HD
 #EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
 https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Nashe_Nasledie_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5NjQyODQ0NywiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk1ODIzNjQ3LCJzZXNzaW9uX2lkIjoiNzk0YjMzMzRkZjc3MWFlNWNmODRkMWZkM2FhYzBhMTciLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.XTgbqRXmGzwAxsWd-Fm1rSWoz1PHIc6ONwuGT8fqSpk
-#EXTINF:-1 tvg-name="Кино и Жизнь" tvg-id="kino-i-zhizn" tvg-logo="https://epg.iptvx.one/picons/kino-i-zhizn.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", КИНО И ЖИЗНЬ
-#EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
-https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=YNZZagwMZs1zUlkJ_Hb7nA&e=2091270838&scheme=https
-#EXTINF:-1 tvg-name="Кинолаффка" tvg-id="kinolaffka" tvg-logo="https://epg.iptvx.one/picons/kinolaffka.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", КИНОЛАФФКА
-#EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
-https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=IBP61BYuuDLdM4bq0ZUokg&e=2091270837&scheme=https
-#EXTINF:-1 tvg-name="Киножелезо" tvg-id="kinozelezo" tvg-logo="https://epg.iptvx.one/picons/kinozelezo.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", КИНОЖЕЛЕЗО
-#EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
-https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=IBP61BYuuDLdM4bq0ZUokg&e=2091270837&scheme=https
-#EXTINF:-1 tvg-name="Epic Media Plus" tvg-id="epic-media-plus" tvg-logo="https://epg.iptvx.one/picons/epic-media-plus.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", EPIC MEDIA PLUS
-#EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
-https://bl.rutube.ru/livestream/0ed0696149c131d3a7349372d730d4e6/index.m3u8?s=T7kmO0gSrN990Edr4CwVNQ&e=2095896383&scheme=https
-#EXTINF:-1 tvg-name="Epic Media Love" tvg-id="epic-media-love" tvg-logo="https://epg.iptvx.one/picons/epic-media-love.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", EPIC MEDIA LOVE
-#EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
-https://bl.rutube.ru/livestream/21f3993ed8291b70208aa06c982c731f/index.m3u8?s=DpoFy3rd67_a3_Fhhcy8SQ&e=2095896383&scheme=https
-#EXTINF:-1 tvg-name="Детективы КД" tvg-id="detekt-kd" tvg-logo="https://epg.iptvx.one/picons/detekt-kd.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", ДЕТЕКТИВЫ КАЖДЫЙ ДЕНЬ
-#EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
-https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=kRMnWT3L1BYMHuLVb8w1sQ&e=2091270838&scheme=https
-#EXTINF:-1 tvg-name="Тайна" tvg-id="tayna" tvg-logo="https://epg.iptvx.one/picons/tayna.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", ТАЙНА
-#EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
-https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=5N-OM0YnnmK6tt_8r8_eQg&e=2095896367&scheme=https
