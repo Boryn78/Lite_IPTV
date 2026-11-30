@@ -427,9 +427,15 @@ http://195.64.140.147:10139/139
 #EXTINF:-1 tvg-id="tlc" tvg-name="TLC HD" tvg-logo="https://iptvx.one/picons/tlc.png" group-title="🌏 ПОЗНАВАТЕЛЬНЫЕ", TLC
 #EXTGRP:🌏 ПОЗНАВАТЕЛЬНЫЕ
 https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=fNWX74xqxg0U9qc5Euw3WA&e=2094860693&scheme=https
+#EXTINF:-1 tvg-id="animal-planet" tvg-name="ANIMAL PLANET" tvg-logo="https://iptvx.one/picons/animal-planet-eu.png" group-title="🌏 ПОЗНАВАТЕЛЬНЫЕ", ANIMAL PLANET
+#EXTGRP:🌏 ПОЗНАВАТЕЛЬНЫЕ
+https://bl.rutube.ru/livestream/4004c8f6817b9ae1bd0d418905ae2b02/index.m3u8?s=doBuelGSefaX1g6J82Z0Fg&e=2093649443&scheme=https
 #EXTINF:-1 tvg-id="animal-planet" tvg-name="ANIMAL PLANET" tvg-logo="https://iptvx.one/picons/animal-planet-eu.png" group-title="🌏 ПОЗНАВАТЕЛЬНЫЕ", ANIMAL PLANET (Torrent TV)
 #EXTGRP:🌏 ПОЗНАВАТЕЛЬНЫЕ
 http://127.0.0.1:6878/ace/getstream?infohash=568159b1059c7bbe3eaf40f123541fef86ef83cb
+#EXTINF:-1 tvg-id="discovery-channel" tvg-name="DISCOVERY CHANNEL" tvg-logo="https://iptvx.one/picons/discovery-channel.png" group-title="🌏 ПОЗНАВАТЕЛЬНЫЕ", DISCOVERY CHANNEL
+#EXTGRP:🌏 ПОЗНАВАТЕЛЬНЫЕ
+https://bl.rutube.ru/livestream/6422d62f7e1f87bc3aec45b462cd89ea/index.m3u8?s=SPhjDFs5lWclx7mvaon2Lw&e=2095896365&scheme=https
 #EXTINF:-1 tvg-id="discovery-channel" tvg-name="DISCOVERY CHANNEL" tvg-logo="https://iptvx.one/picons/discovery-channel.png" group-title="🌏 ПОЗНАВАТЕЛЬНЫЕ", DISCOVERY CHANNEL HD (Torrent TV)
 #EXTGRP:🌏 ПОЗНАВАТЕЛЬНЫЕ
 http://127.0.0.1:6878/ace/getstream?id=09f099db0453cf7517e133533aadfd5136eca771
@@ -2632,6 +2638,9 @@ https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=YN
 #EXTINF:-1 tvg-name="Кинолаффка" tvg-id="kinolaffka" tvg-logo="https://epg.iptvx.one/picons/kinolaffka.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", КИНОЛАФФКА
 #EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
 https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=IBP61BYuuDLdM4bq0ZUokg&e=2091270837&scheme=https
+#EXTINF:-1 tvg-name="Киножелезо" tvg-id="kinozelezo" tvg-logo="https://epg.iptvx.one/picons/kinozelezo.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", КИНОЖЕЛЕЗО
+#EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
+https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=IBP61BYuuDLdM4bq0ZUokg&e=2091270837&scheme=https
 #EXTINF:-1 tvg-name="Epic Media Plus" tvg-id="epic-media-plus" tvg-logo="https://epg.iptvx.one/picons/epic-media-plus.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", EPIC MEDIA PLUS
 #EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
 https://bl.rutube.ru/livestream/0ed0696149c131d3a7349372d730d4e6/index.m3u8?s=T7kmO0gSrN990Edr4CwVNQ&e=2095896383&scheme=https
@@ -2641,3 +2650,6 @@ https://bl.rutube.ru/livestream/21f3993ed8291b70208aa06c982c731f/index.m3u8?s=Dp
 #EXTINF:-1 tvg-name="Детективы КД" tvg-id="detekt-kd" tvg-logo="https://epg.iptvx.one/picons/detekt-kd.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", ДЕТЕКТИВЫ КАЖДЫЙ ДЕНЬ
 #EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
 https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=kRMnWT3L1BYMHuLVb8w1sQ&e=2091270838&scheme=https
+#EXTINF:-1 tvg-name="Тайна" tvg-id="tayna" tvg-logo="https://epg.iptvx.one/picons/tayna.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", ТАЙНА
+#EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
+https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=5N-OM0YnnmK6tt_8r8_eQg&e=2095896367&scheme=https
