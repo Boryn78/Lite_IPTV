@@ -2608,6 +2608,12 @@ https://stream-msk-17.ott.tricolor.tv/dtv/id944_MSKSG-PVR-1--KinoMult_SD/03/plst
 #EXTINF:-1 tvg-name="Тарарам!" tvg-id="tararam" tvg-logo="https://epg.iptvx.one/picons/tararam.png" group-title="🧸 ДЕТСКИЕ", ТАРАРАМ!
 #EXTGRP:🧸 ДЕТСКИЕ
 https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=TARARAM_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5NjQyODQ0NywiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk1ODIzNjQ3LCJzZXNzaW9uX2lkIjoiNzk0YjMzMzRkZjc3MWFlNWNmODRkMWZkM2FhYzBhMTciLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.XTgbqRXmGzwAxsWd-Fm1rSWoz1PHIc6ONwuGT8fqSpk
+#EXTINF:-1 tvg-name="Nickelodeon" tvg-id="nickelodeon-ru" tvg-logo="https://epg.iptvx.one/picons/nickelodeon-ru.png" group-title="🧸 ДЕТСКИЕ", NICKELODEON
+#EXTGRP:🧸 ДЕТСКИЕ
+https://bl.rutube.ru/livestream/e902c1a059034a1537430b2aa5aedece/index.m3u8?s=LWZMd45CPHWVrleSyCk-kQ&e=2093649477&scheme=https
+#EXTINF:-1 tvg-name="Cartoon Network" tvg-id="cartoon-network" tvg-logo="https://epg.iptvx.one/picons/cartoon-network.png" group-title="🧸 ДЕТСКИЕ", CARTOON NETWORK
+#EXTGRP:🧸 ДЕТСКИЕ
+https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=Q72GbZbfNJPu0IFVusGKUw&e=2095896420&scheme=https
 #EXTINF:-1 tvg-name="SCREAM" tvg-logo="https://iptvx.one/picons/scream.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", SCREAM
 #EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
 http://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Scream.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5NjQyODQ0NywiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk1ODIzNjQ3LCJzZXNzaW9uX2lkIjoiNzk0YjMzMzRkZjc3MWFlNWNmODRkMWZkM2FhYzBhMTciLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.XTgbqRXmGzwAxsWd-Fm1rSWoz1PHIc6ONwuGT8fqSpk
