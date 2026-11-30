@@ -2629,9 +2629,15 @@ https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Nashe_Nasled
 #EXTINF:-1 tvg-name="Кино и Жизнь" tvg-id="kino-i-zhizn" tvg-logo="https://epg.iptvx.one/picons/kino-i-zhizn.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", КИНО И ЖИЗНЬ
 #EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
 https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=YNZZagwMZs1zUlkJ_Hb7nA&e=2091270838&scheme=https
-#EXTINF:-1 tvg-name="Кинолаффка" tvg-id="" tvg-logo="https://pic.rtbcdn.ru/video/2025-03-14/87/c6/87c6d211fd30f5019ebf2bc074b5f7e5.jpg?width=500" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", КИНОЛАФФКА
+#EXTINF:-1 tvg-name="Кинолаффка" tvg-id="kinolaffka" tvg-logo="https://epg.iptvx.one/picons/kinolaffka.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", КИНОЛАФФКА
 #EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
 https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=IBP61BYuuDLdM4bq0ZUokg&e=2091270837&scheme=https
-#EXTINF:-1 tvg-name="Детективы каждый день" tvg-id="" tvg-logo="https://avatars.mds.yandex.net/i?id=8e7b7206144c6c54a414e074400b5c3da962ecfe-5287720-images-thumbs&n=13" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", ДЕТЕКТИВЫ КАЖДЫЙ ДЕНЬ
+#EXTINF:-1 tvg-name="Epic Media Plus" tvg-id="epic-media-plus" tvg-logo="https://epg.iptvx.one/picons/epic-media-plus.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", EPIC MEDIA PLUS
+#EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
+https://bl.rutube.ru/livestream/0ed0696149c131d3a7349372d730d4e6/index.m3u8?s=T7kmO0gSrN990Edr4CwVNQ&e=2095896383&scheme=https
+#EXTINF:-1 tvg-name="Epic Media Love" tvg-id="epic-media-love" tvg-logo="https://epg.iptvx.one/picons/epic-media-love.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", EPIC MEDIA LOVE
+#EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
+https://bl.rutube.ru/livestream/21f3993ed8291b70208aa06c982c731f/index.m3u8?s=DpoFy3rd67_a3_Fhhcy8SQ&e=2095896383&scheme=https
+#EXTINF:-1 tvg-name="Детективы КД" tvg-id="detekt-kd" tvg-logo="https://epg.iptvx.one/picons/detekt-kd.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", ДЕТЕКТИВЫ КАЖДЫЙ ДЕНЬ
 #EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
 https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=kRMnWT3L1BYMHuLVb8w1sQ&e=2091270838&scheme=https
