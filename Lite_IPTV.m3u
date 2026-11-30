@@ -382,9 +382,6 @@ https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Kinozal_6.m3
 #EXTINF:-1 tvg-name="Зал 3 (Триколор)" tvg-id="zal-03-tricolor" tvg-logo="https://epg.iptvx.one/picons/zal-03-tricolor.png" group-title="🎞️ КИНОЗАЛЫ", МЕНТОВСКИЕ ВОЙНЫ
 #EXTGRP:🎞️ КИНОЗАЛЫ
 https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Kinozal_3.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5NjQyODQ0NywiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk1ODIzNjQ3LCJzZXNzaW9uX2lkIjoiNzk0YjMzMzRkZjc3MWFlNWNmODRkMWZkM2FhYzBhMTciLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.XTgbqRXmGzwAxsWd-Fm1rSWoz1PHIc6ONwuGT8fqSpk
-#EXTINF:-1 tvg-name="Зал 14 (Триколор)" tvg-id="zal-14-tricolor" tvg-logo="https://epg.iptvx.one/picons/zal-14-tricolor.png" group-title="🎞️ КИНОЗАЛЫ", МАЖОР
-#EXTGRP:🎞️ КИНОЗАЛЫ
-https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Kinozal_14.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5NjQyODQ0NywiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk1ODIzNjQ3LCJzZXNzaW9uX2lkIjoiNzk0YjMzMzRkZjc3MWFlNWNmODRkMWZkM2FhYzBhMTciLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.XTgbqRXmGzwAxsWd-Fm1rSWoz1PHIc6ONwuGT8fqSpk
 #EXTINF:-1 tvg-id="national-geographic" tvg-name="NATIONAL GEOGRAPHIC" tvg-logo="http://stb.uspeh.sbs/images/logo_chanel/NATGEO200.png" group-title="🌏 ПОЗНАВАТЕЛЬНЫЕ", NATIONAL GEOGRAPHIC 
 #EXTGRP:🌏 ПОЗНАВАТЕЛЬНЫЕ
 https://bl.rutube.ru/livestream/2619fc295c16585ef018041d88f14db0/index.m3u8?s=33YSBORTlX_IGCdo38vLYQ&e=2091270834&scheme=https
