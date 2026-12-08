@@ -2066,10 +2066,38 @@ https://bl.rutube.ru/livestream/e08e513c4e33f52fce3a975b5cb6932c/index.m3u8?s=vQ
 #EXTINF:-1 tvg-name="Кино и сериалы 24/7" tvg-id="" tvg-logo="https://epg.iptvx" group-title="🎞️ КИНОЗАЛЫ", КИНО И СЕРИАЛЫ 24/7
 #EXTGRP:🎞️ КИНОЗАЛЫ
 https://bl.rutube.ru/livestream/300560a65014ec501a25b1f79df9ad90/index.m3u8?s=sgxBAQpOIPnt0ZsBfVczOg&e=2096129136&scheme=https
-#EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://epg.iptvx" group-title="🎞️ КИНОЗАЛЫ", ПЕРВЫЙ ОТДЕЛ
+#EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://epg.iptvx" group-title="🎞️ КИНОЗАЛЫ", НТВ ПЕРВЫЙ ОТДЕЛ
 #EXTGRP:🎞️ КИНОЗАЛЫ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://cdn-dvr.ntv.ru/Perviy_otdel/tracks-v1a1/mono.ts.m3u8?filter.tracks=v2v1v3v4v5a1l1t1
+#EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://epg.iptvx" group-title="🎞️ КИНОЗАЛЫ", НТВ НЕВСКИЙ
+#EXTGRP:🎞️ КИНОЗАЛЫ
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+https://cdn-dvr.ntv.ru/Nevskiy/tracks-v1a1/mono.ts.m3u8?filter.tracks=v2v1v3v4v5a1l1t1
+#EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://epg.iptvx" group-title="🎞️ КИНОЗАЛЫ", НТВ ПЁС
+#EXTGRP:🎞️ КИНОЗАЛЫ
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+https://cdn-dvr.ntv.ru/Pes/tracks-v1a1/mono.ts.m3u8?filter.tracks=v2v1v3v4v5a1l1t1
+#EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://epg.iptvx" group-title="🎞️ КИНОЗАЛЫ", НТВ ШЕФ
+#EXTGRP:🎞️ КИНОЗАЛЫ
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+https://cdn-dvr.ntv.ru/Shef/tracks-v1a1/mono.ts.m3u8?filter.tracks=v2v1v3v4v5a1l1t1
+#EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://epg.iptvx" group-title="🎞️ КИНОЗАЛЫ", НТВ БАЛАБОЛ
+#EXTGRP:🎞️ КИНОЗАЛЫ
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+https://cdn-dvr.ntv.ru/Balabol/tracks-v1a1/mono.ts.m3u8?filter.tracks=v2v1v3v4v5a1l1t1
+#EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://epg.iptvx" group-title="🎞️ КИНОЗАЛЫ", НТВ ПЯТЬ МИНУТ ТИШИНЫ
+#EXTGRP:🎞️ КИНОЗАЛЫ
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+https://cdn-dvr.ntv.ru/5_minut_tishiny/tracks-v1a1/mono.ts.m3u8?filter.tracks=v2v1v3v4v5a1l1t1
+#EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://epg.iptvx" group-title="🎞️ КИНОЗАЛЫ", НТВ СКОРАЯ ПОМОЩЬ
+#EXTGRP:🎞️ КИНОЗАЛЫ
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+https://cdn-dvr.ntv.ru/Skoraja_pomosh/tracks-v1a1/mono.ts.m3u8?filter.tracks=v2v1v3v4v5a1l1t1
+#EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://epg.iptvx" group-title="🎞️ КИНОЗАЛЫ", НТВ СЛЕДСТВИЕ ВЕЛИ
+#EXTGRP:🎞️ КИНОЗАЛЫ
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+https://cdn-dvr.ntv.ru/sledstvie/tracks-v1a1/mono.ts.m3u8?filter.tracks=v2v1v3v4v5a1l1t1
 #EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="Якутия 24" tvg-name="ЯКУТИЯ 24" tvg-logo="https://karnei4.github.io/convert/logo-z/ec13e06757f6238f6924b6427913b4e5.png" group-title="🗺️ РЕГИОНАЛЬНЫЕ", ЯКУТИЯ 24
 #EXTGRP:🗺️ РЕГИОНАЛЬНЫЕ
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
