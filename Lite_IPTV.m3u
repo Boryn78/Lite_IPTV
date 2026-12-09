@@ -2664,12 +2664,6 @@ https://stream-msk-17.ott.tricolor.tv/dtv/id944_MSKSG-PVR-1--KinoMult_SD/03/plst
 #EXTINF:-1 tvg-name="Тарарам!" tvg-id="tararam" tvg-logo="https://epg.iptvx.one/picons/tararam.png" group-title="🧸 ДЕТСКИЕ", ТАРАРАМ!
 #EXTGRP:🧸 ДЕТСКИЕ
 https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=TARARAM_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5NzAyOTk1NywiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk2NDI1MTU3LCJzZXNzaW9uX2lkIjoiNzFkMTNlODNiOGQ1OWYxMWU4ZmI4MzljNGQ3MzgyMTMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.9nyc6Euev2tVAdPl_645yRG3qEbE5HycgiTLvZuMZdQ
-#EXTINF:-1 tvg-name="Nickelodeon" tvg-id="nickelodeon-ru" tvg-logo="https://epg.iptvx.one/picons/nickelodeon-ru.png" group-title="🧸 ДЕТСКИЕ", NICKELODEON
-#EXTGRP:🧸 ДЕТСКИЕ
-https://bl.rutube.ru/livestream/e902c1a059034a1537430b2aa5aedece/index.m3u8?s=LWZMd45CPHWVrleSyCk-kQ&e=2093649477&scheme=https
-#EXTINF:-1 tvg-name="Cartoon Network" tvg-id="cartoon-network" tvg-logo="https://epg.iptvx.one/picons/cartoon-network.png" group-title="🧸 ДЕТСКИЕ", CARTOON NETWORK
-#EXTGRP:🧸 ДЕТСКИЕ
-https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=Q72GbZbfNJPu0IFVusGKUw&e=2095896420&scheme=https
 #EXTINF:-1 tvg-name="Смайлик ТВ" tvg-id="smaylik-tv" tvg-logo="https://epg.iptvx.one/picons/smaylik-tv.png" group-title="🧸 ДЕТСКИЕ", СМАЙЛ ТВ
 #EXTGRP:🧸 ДЕТСКИЕ
 https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=NN8_5tnGECNqI4abwxzM5A&e=2095896419&scheme=https
@@ -2721,3 +2715,9 @@ https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Telecafe.m3u
 #EXTINF:-1 tvg-name="Kinojam 3 HD" tvg-id="kinojam3" tvg-logo="https://epg.iptvx.one/picons/kinojam3.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", KINOJAM 3 HD
 #EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
 https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Nashe_Nasledie_HD.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5NzAyOTk1NywiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk2NDI1MTU3LCJzZXNzaW9uX2lkIjoiNzFkMTNlODNiOGQ1OWYxMWU4ZmI4MzljNGQ3MzgyMTMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.9nyc6Euev2tVAdPl_645yRG3qEbE5HycgiTLvZuMZdQ
+#EXTINF:-1 tvg-name="Киносезон" tvg-id="kinosezon" tvg-logo="https://epg.iptvx.one/picons/kinosezon.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", КИНОСЕЗОН
+#EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
+http://stitch.teletarget.ru/vintera/movieseason/index.m3u8
+#EXTINF:-1 tvg-name="Советское кино" tvg-id="sovetskoe-kino" tvg-logo="https://www.tvigle.ru/media/channels/images/sovietmovie_500.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", СОВЕТСКОЕ КИНО
+#EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
+http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
