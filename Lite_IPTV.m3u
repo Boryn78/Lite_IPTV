@@ -2063,35 +2063,35 @@ https://bl.rutube.ru/livestream/e08e513c4e33f52fce3a975b5cb6932c/index.m3u8?s=vQ
 #EXTINF:-1 tvg-name="Кино и сериалы 24/7" tvg-id="" tvg-logo="https://epg.iptvx" group-title="🎞️ КИНОЗАЛЫ", КИНО И СЕРИАЛЫ 24/7
 #EXTGRP:🎞️ КИНОЗАЛЫ
 https://bl.rutube.ru/livestream/300560a65014ec501a25b1f79df9ad90/index.m3u8?s=sgxBAQpOIPnt0ZsBfVczOg&e=2096129136&scheme=https
-#EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://epg.iptvx" group-title="🎞️ КИНОЗАЛЫ", НТВ ПЕРВЫЙ ОТДЕЛ
+#EXTINF:-1 tvg-name="НТВ ПЕРВЫЙ ОТДЕЛ" tvg-id="" tvg-logo="http://mtsby.server-img.lfstrm.tv/images/archive-images/media/e3/31/e331b77c90b4dab06025d7b085365598" group-title="🎞️ КИНОЗАЛЫ", НТВ ПЕРВЫЙ ОТДЕЛ
 #EXTGRP:🎞️ КИНОЗАЛЫ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://cdn-dvr.ntv.ru/Perviy_otdel/tracks-v1a1/mono.ts.m3u8?filter.tracks=v2v1v3v4v5a1l1t1
-#EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://epg.iptvx" group-title="🎞️ КИНОЗАЛЫ", НТВ НЕВСКИЙ
+#EXTINF:-1 tvg-name="НТВ НЕВСКИЙ" tvg-id="" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2024/20240729/nevski_ttl_c.jpg" group-title="🎞️ КИНОЗАЛЫ", НТВ НЕВСКИЙ
 #EXTGRP:🎞️ КИНОЗАЛЫ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://cdn-dvr.ntv.ru/Nevskiy/tracks-v1a1/mono.ts.m3u8?filter.tracks=v2v1v3v4v5a1l1t1
-#EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://epg.iptvx" group-title="🎞️ КИНОЗАЛЫ", НТВ ПЁС
+#EXTINF:-1 tvg-name="НТВ ПЁС" tvg-id="" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2021/20211228/pes6_tlt_c.jpg" group-title="🎞️ КИНОЗАЛЫ", НТВ ПЁС
 #EXTGRP:🎞️ КИНОЗАЛЫ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://cdn-dvr.ntv.ru/Pes/tracks-v1a1/mono.ts.m3u8?filter.tracks=v2v1v3v4v5a1l1t1
-#EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://epg.iptvx" group-title="🎞️ КИНОЗАЛЫ", НТВ ШЕФ
+#EXTINF:-1 tvg-name="НТВ ШЕФ" tvg-id="" tvg-logo="https://cdn2-static.ntv.ru/home/promo/2025/20250220/sh1.jpg" group-title="🎞️ КИНОЗАЛЫ", НТВ ШЕФ
 #EXTGRP:🎞️ КИНОЗАЛЫ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://cdn-dvr.ntv.ru/Shef/tracks-v1a1/mono.ts.m3u8?filter.tracks=v2v1v3v4v5a1l1t1
-#EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://epg.iptvx" group-title="🎞️ КИНОЗАЛЫ", НТВ БАЛАБОЛ
+#EXTINF:-1 tvg-name="НТВ БАЛАБОЛ" tvg-id="" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2026/20260707/balabol9_ttl_n_c.jpg" group-title="🎞️ КИНОЗАЛЫ", НТВ БАЛАБОЛ
 #EXTGRP:🎞️ КИНОЗАЛЫ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://cdn-dvr.ntv.ru/Balabol/tracks-v1a1/mono.ts.m3u8?filter.tracks=v2v1v3v4v5a1l1t1
-#EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://epg.iptvx" group-title="🎞️ КИНОЗАЛЫ", НТВ ПЯТЬ МИНУТ ТИШИНЫ
+#EXTINF:-1 tvg-name="НТВ ПЯТЬ МИНУТ ТИШИНЫ" tvg-id="" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2026/20260603/5minut_lesa_1920-2.jpg" group-title="🎞️ КИНОЗАЛЫ", НТВ ПЯТЬ МИНУТ ТИШИНЫ
 #EXTGRP:🎞️ КИНОЗАЛЫ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://cdn-dvr.ntv.ru/5_minut_tishiny/tracks-v1a1/mono.ts.m3u8?filter.tracks=v2v1v3v4v5a1l1t1
-#EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://epg.iptvx" group-title="🎞️ КИНОЗАЛЫ", НТВ СКОРАЯ ПОМОЩЬ
+#EXTINF:-1 tvg-name="НТВ СКОРАЯ ПОМОЩЬ" tvg-id="" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2025/20251201/skoraya8_ttl_c.jpg" group-title="🎞️ КИНОЗАЛЫ", НТВ СКОРАЯ ПОМОЩЬ
 #EXTGRP:🎞️ КИНОЗАЛЫ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://cdn-dvr.ntv.ru/Skoraja_pomosh/tracks-v1a1/mono.ts.m3u8?filter.tracks=v2v1v3v4v5a1l1t1
-#EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://epg.iptvx" group-title="🎞️ КИНОЗАЛЫ", НТВ СЛЕДСТВИЕ ВЕЛИ
+#EXTINF:-1 tvg-name="НТВ СЛЕДСТВИЕ ВЕЛИ" tvg-id="" tvg-logo="https://avatars.mds.yandex.net/i?id=f4101dacf96a2e2ab51b6d0e62575be3_l-12822923-images-thumbs&n=13" group-title="🎞️ КИНОЗАЛЫ", НТВ СЛЕДСТВИЕ ВЕЛИ
 #EXTGRP:🎞️ КИНОЗАЛЫ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://cdn-dvr.ntv.ru/sledstvie/tracks-v1a1/mono.ts.m3u8?filter.tracks=v2v1v3v4v5a1l1t1
