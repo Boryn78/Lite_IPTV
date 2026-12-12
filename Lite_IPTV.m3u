@@ -2643,7 +2643,7 @@ http://127.0.0.1:6878/ace/getstream?id=1d316bb0fd6a7741ac8c9a8972b6710e71d84791
 #EXTINF:-1 tvg-name="BCU СВАТЫ HD" tvg-logo="https://iptvx.one/picons/bcu-svaty.png" group-title="🎞️ КИНОЗАЛЫ", BCU СВАТЫ HD (Torrent TV)
 #EXTGRP:🎞️ КИНОЗАЛЫ
 http://127.0.0.1:6878/ace/getstream?id=5cea434c891d27aa66d87d3b23d91ab74c1c72f8
-#EXTINF:-1 tvg-id="bcu-fantasy" tvg-name="BCU Fantasy" tvg-logo="https://iptvx.one/picons/bcu-fantasy.png" group-title="🎞️ КИНОЗАЛЫ", BCU FANTASY HD (Torrent TV)
+#EXTINF:-1 tvg-id="bcu-fantasy-hdr" tvg-name="BCU Fantasy" tvg-logo="https://iptvx.one/picons/bcu-fantasy-hdr.png" group-title="🎞️ КИНОЗАЛЫ", BCU FANTASY HD (Torrent TV)
 #EXTGRP:🎞️ КИНОЗАЛЫ
 http://127.0.0.1:6878/ace/getstream?id=59623cb797c031a5aa4922eb219851547cb346b0
 #EXTINF:-1 tvg-name="BCU CINEMA+ HD" tvg-logo="https://iptvx.one/picons/bcu-cinemaplus.png" group-title="🎞️ КИНОЗАЛЫ", BCU CINEMA+ HD (Torrent TV)
