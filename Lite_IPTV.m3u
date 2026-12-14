@@ -247,6 +247,9 @@ http://185.121.1.163:8083/Kinopremyera/index.m3u8
 #EXTINF:-1 tvg-id="kinopremiera-hd" tvg-name="КИНОПРЕМЬЕРА" tvg-logo="https://iptvx.one/picons/kinopremiera.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", КИНОПРЕМЬЕРА HD (Torrent TV)
 #EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
 http://127.0.0.1:6878/ace/getstream?id=94ed8b55a5e30f9ce93b018c80fba3c0a29a3ce6
+#EXTINF:-1 tvg-id="kinosvidanie" tvg-name="КИНОСВИДАНИЕ" tvg-logo="https://iptvx.one/picons/kinosvidanie.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", КИНОСВИДАНИЕ
+#EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
+https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
 #EXTINF:-1 tvg-id="kinosvidanie" tvg-name="КИНОСВИДАНИЕ" tvg-logo="https://iptvx.one/picons/kinosvidanie.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", КИНОСВИДАНИЕ HD (Torrent TV)
 #EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
 http://127.0.0.1:6878/ace/getstream?id=f5302ed56cf6af61378b2527524398558d9cddde
@@ -626,13 +629,13 @@ http://127.0.0.1:6878/ace/getstream?id=fce354f24fe26ca527e2c38b14eb7b0c81f756dd
 https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Start.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5NzYzNTAwMiwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MDMwMjAyLCJzZXNzaW9uX2lkIjoiMWRmNjkzMWIyMzBmZmVkZDUwZDdlNWI0MzlmMDVkMDciLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.0cZHKGxkbp3lCsAyxD3DdQFXZkESK8YpaYEBhO0dTtM
 #EXTINF:-1 tvg-id="eurosport1" tvg-name="EUROSPORT 1" tvg-logo="https://karnei4.github.io/convert/index_files/eurosport1_hd.png" group-title="🏅 СПОРТ", EUROSPORT 1 HD
 #EXTGRP:🏅 СПОРТ
-http://31.148.5.241/Eurosport_1_HD/index.m3u8
+http://91.205.196.7:8000/play/a02v
 #EXTINF:-1 tvg-id="eurosport1" tvg-name="EUROSPORT 1" tvg-logo="https://karnei4.github.io/convert/index_files/eurosport1_hd.png" group-title="🏅 СПОРТ", EUROSPORT 1 FHD 50 (Torrent TV)
 #EXTGRP:🏅 СПОРТ
 http://127.0.0.1:6878/ace/getstream?id=1b0bc4d4dcd609d3c092712e721392b199f50a62
 #EXTINF:-1 tvg-id="eurosport2" tvg-name="EUROSPORT 2" tvg-logo="https://karnei4.github.io/convert/index_files/eurosport2_hd.png" group-title="🏅 СПОРТ", EUROSPORT 2 HD
 #EXTGRP:🏅 СПОРТ
-http://31.148.5.241/Eurosport_2_HD/index.m3u8
+http://91.205.196.7:8000/play/a02w
 #EXTINF:-1 tvg-id="eurosport2" tvg-name="EUROSPORT 2" tvg-logo="https://karnei4.github.io/convert/index_files/eurosport2_hd.png" group-title="🏅 СПОРТ", EUROSPORT 2 FHD 50 (Torrent TV)
 #EXTGRP:🏅 СПОРТ
 http://127.0.0.1:6878/ace/getstream?id=6176281b9c46a5621a0e88524f8dc621f173b8e0
@@ -1973,7 +1976,7 @@ https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Kinozal_32.m
 #EXTINF:-1 tvg-name="Зал 3" tvg-id="zal-33-tricolor" tvg-logo="https://avatars.dzeninfra.ru/get-zen_doc/9233083/pub_63fe176858c9373baa6a3533_63fe17ae58c9373baa6a537e/scale_1200" group-title="🎞️ КИНОЗАЛЫ", КОМИССАР РЕКС
 #EXTGRP:🎞️ КИНОЗАЛЫ
 https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Kinozal_33.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5NzYzNTAwMiwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MDMwMjAyLCJzZXNzaW9uX2lkIjoiMWRmNjkzMWIyMzBmZmVkZDUwZDdlNWI0MzlmMDVkMDciLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.0cZHKGxkbp3lCsAyxD3DdQFXZkESK8YpaYEBhO0dTtM
-#EXTINF:-1 tvg-name="Зал 8" tvg-id="zal-08-tricolor" tvg-logo="https://epg.iptvx.one/picons/zal-08-tricolor.png" group-title="🎞️ КИНОЗАЛЫ", АГЕНТ НАЦИОНАЛЬНОЙ БЕЗОПАСНОСТИ
+#EXTINF:-1 tvg-name="Зал 8" tvg-id="zal-08-tricolor" tvg-logo="https://epg.iptvx.one/picons/zal-08-tricolor.png" group-title="🎞️ КИНОЗАЛЫ", ДАЛЬНОБОЙЩИКИ
 #EXTGRP:🎞️ КИНОЗАЛЫ
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Kinozal_8.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5NzYzNTAwMiwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MDMwMjAyLCJzZXNzaW9uX2lkIjoiMWRmNjkzMWIyMzBmZmVkZDUwZDdlNWI0MzlmMDVkMDciLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.0cZHKGxkbp3lCsAyxD3DdQFXZkESK8YpaYEBhO0dTtM
 #EXTINF:-1 tvg-name="Зал 21" tvg-id="zal-21-tricolor" tvg-logo="https://epg.iptvx.one/picons/zal-21-tricolor.png" group-title="🎞️ КИНОЗАЛЫ", ЗОЛОТАЯ КОЛЛЕКЦИЯ ЛЕНФИЛЬМА
@@ -1985,7 +1988,7 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=kinozal_22_sd.m3
 #EXTINF:-1 tvg-id="zal-31-tricolor" tvg-name="Зал 31" tvg-logo="https://epg.iptvx.one/picons/zal-31-tricolor.png" group-title="🎞️ КИНОЗАЛЫ", ЗНАХАРЬ
 #EXTGRP:🎞️ КИНОЗАЛЫ
 https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Kinozal_31.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5NzYzNTAwMiwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MDMwMjAyLCJzZXNzaW9uX2lkIjoiMWRmNjkzMWIyMzBmZmVkZDUwZDdlNWI0MzlmMDVkMDciLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.0cZHKGxkbp3lCsAyxD3DdQFXZkESK8YpaYEBhO0dTtM
-#EXTINF:-1 tvg-id="zal-37-tricolor" tvg-name="Зал 31" tvg-logo="https://epg.iptvx.one/picons/zal-37-tricolor.png" group-title="🎞️ КИНОЗАЛЫ", АГЕНТ ОСОБОГО НАЗНАЧЕНИЯ
+#EXTINF:-1 tvg-id="zal-37-tricolor" tvg-name="Зал 31" tvg-logo="https://epg.iptvx.one/picons/zal-37-tricolor.png" group-title="🎞️ КИНОЗАЛЫ", ЗАЩИТА КРАСИНА
 #EXTGRP:🎞️ КИНОЗАЛЫ
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Kinozal37.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5NzYzNTAwMiwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MDMwMjAyLCJzZXNzaW9uX2lkIjoiMWRmNjkzMWIyMzBmZmVkZDUwZDdlNWI0MzlmMDVkMDciLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.0cZHKGxkbp3lCsAyxD3DdQFXZkESK8YpaYEBhO0dTtM
 #EXTINF:-1 tvg-name="Кино и Жизнь" tvg-id="kino-i-zhizn" tvg-logo="https://epg.iptvx.one/picons/kino-i-zhizn.png" group-title="🎞️ КИНОЗАЛЫ", КИНО И ЖИЗНЬ
