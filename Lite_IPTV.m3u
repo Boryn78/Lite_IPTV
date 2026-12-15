@@ -2700,6 +2700,10 @@ http://178.134.1.158:8081/TVXXI/index.m3u8
 #EXTINF:-1  tvg-name="Музыка 2 International" tvg-logo="https://tv2free.ru/sites/default/files/styles/medium/public/tv-logo/tv-muzyka-2-international.jpg?itok=QBzJqaoB" group-title="🎵 МУЗЫКА", Музыка 2 International
 #EXTGRP:🎵 МУЗЫКА
 http://kino-1.catcast.tv/content/37742/index.m3u8
+#EXTINF:-1  tvg-name="" tvg-logo="https://tv2free.ru/s" group-title="🎵 МУЗЫКА", ТЕСТ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTGRP:🎵 МУЗЫКА
+https://mhd156.iptv2022.com/x/iy5EFqTfJYi55NbHt4M9oQ,1797429102/streaming/folk_music/324/5/tracks-v5a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="BCU HISTORY HD" tvg-logo="https://iptvx.one/picons/bcu-history.png" group-title="🎞️ КИНОЗАЛЫ", BCU HISTORY HD (Torrent TV)
 #EXTGRP:🎞️ КИНОЗАЛЫ
 http://127.0.0.1:6878/ace/getstream?id=21fcd8e73936b64435d07832c2d8382609f48d6d
