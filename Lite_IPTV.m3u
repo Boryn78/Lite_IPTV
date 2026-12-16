@@ -777,9 +777,6 @@ https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Classic_Musi
 #EXTINF:-1 tvg-name="Жар Птица" tvg-id="zhar-ptica" tvg-logo="https://epg.iptvx.one/picons/zhar-ptica.png" group-title="🎵 МУЗЫКА", ЖАР ПТИЦА
 #EXTGRP:🎵 МУЗЫКА
 https://bl.rutube.ru/livestream/c93be53cba8a4ba6ac311b395a00f4d5/index.m3u8?s=7UwCzNweNi19AJfsiCJQhA&e=2093087723&scheme=https
-#EXTINF:-1 tvg-name="ICONCERTS" tvg-logo="https://iptvx.one/picons/iconcerts.png" group-title="🎵 МУЗЫКА", ICONCERTS (Torrent TV)
-#EXTGRP:🎵 МУЗЫКА
-http://127.0.0.1:6878/ace/getstream?id=f0757d4131090cf4b0652e9a427c350c651e597a
 #EXTINF:-1 tvg-id="pervy-mn1" tvg-name="ПЕРВЫЙ КАНАЛ (-1)" tvg-logo="http://i120.fastpic.org/big/2022/0731/5a/975757b7227dd15519c6a0e0d5f0065a.png" group-title="⌚ ЧАСОВЫЕ СДВИГИ", ПЕРВЫЙ КАНАЛ (-1)
 #EXTGRP:⌚ ЧАСОВЫЕ СДВИГИ
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R03_1TV_KLNG/variant.m3u8?version=2
@@ -1797,12 +1794,6 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8
 #EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
-#EXTINF:-1 tvg-name="OCKO" tvg-logo="https://iptvx.one/picons/ocko-cz.png" group-title="🎵 МУЗЫКА", OCKO
-#EXTGRP:🎵 МУЗЫКА
-http://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist/cze/live_hq.m3u8
-#EXTINF:-1 tvg-name="OCKO STAR" tvg-logo="https://i.postimg.cc/c44h5Wth/cz-ocko-star-6827.jpg" group-title="🎵 МУЗЫКА", OCKO STAR
-#EXTGRP:🎵 МУЗЫКА
-http://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist/cze/live_hq.m3u8
 #EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="СПАС" tvg-logo="http://img.smotreshka.tv/image/aHR0cDovL2ltZy5iNjEyLnRpZ2h0dmlkZW8uY29tL2NoYW5uZWxzL3NwYXNfMDFfMDNfMTgucG5n" group-title="👀 РАЗНОЕ", СПАС
 #EXTGRP:👀 РАЗНОЕ
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
@@ -1837,48 +1828,15 @@ https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=TipTop.m3u8&
 #EXTINF:-1 tvg-id="detsky-mir" tvg-name="ДЕТСКИЙ МИР" tvg-logo="https://iptvx.one/picons/detsky-mir.png" group-title="🧸 ДЕТСКИЕ", ДЕТСКИЙ МИР
 #EXTGRP:🧸 ДЕТСКИЕ
 https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Detskiy_Mir.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5NzYzNTAwMiwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MDMwMjAyLCJzZXNzaW9uX2lkIjoiMWRmNjkzMWIyMzBmZmVkZDUwZDdlNWI0MzlmMDVkMDciLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.0cZHKGxkbp3lCsAyxD3DdQFXZkESK8YpaYEBhO0dTtM
-#EXTINF:-1 tvg-name="OCKO EXPRES" tvg-logo="https://iptvx.one/picons/ocko-expres-cz.png" group-title="🎵 МУЗЫКА", OCKO EXPRES
-#EXTGRP:🎵 МУЗЫКА
-http://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist/cze/live_hq.m3u8
-#EXTINF:-1 tvg-name="MTV LIVE HD" tvg-logo="https://iptvx.one/picons/mtv-live-hd.png" group-title="🎵 МУЗЫКА", MTV LIVE HD (Torrent TV)
-#EXTGRP:🎵 МУЗЫКА
-http://127.0.0.1:6878/ace/getstream?id=d8dde4a3b7964a19f144c5ac4c516933831ce782
-#EXTINF:-1 tvg-name="MTV 90s" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/MTV_90s_2022.svg/640px-MTV_90s_2022.svg.png" group-title="🎵 МУЗЫКА", MTV 90s (Torrent TV)
-#EXTGRP:🎵 МУЗЫКА
-http://127.0.0.1:6878/ace/getstream?id=6de86153b53f8abcc16f56b479f26e79f7bf77bf
-#EXTINF:-1 tvg-name="VIVA Russia" tvg-logo="https://karnei4.github.io/convert/VIVA_RU_HD.png" group-title="🎵 МУЗЫКА", VIVA TV HD (Torrent TV)
-#EXTGRP:🎵 МУЗЫКА
-http://127.0.0.1:6878/ace/getstream?id=aaf3060a96b04f621643e031eb61137722981595
 #EXTINF:-1 tvg-name="Deluxe Dance" tvg-logo="https://deluxemusic.de/wp-content/uploads/sites/4/2023/01/DLX_KONTOR_RGB-1.png" group-title="🎵 МУЗЫКА", Deluxe Dance
 #EXTGRP:🎵 МУЗЫКА
 http://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
-#EXTINF:-1 tvg-name="Deluxe Flashback" tvg-logo="https://deluxemusic.de/wp-content/uploads/sites/4/2023/01/DLX_FLASHBACK_LOGO_RGB-1.png" group-title="🎵 МУЗЫКА", Deluxe Flashback
-#EXTGRP:🎵 МУЗЫКА
-http://sdn-global-live-streaming-packager-cache.3qsdn.com/65185/65185_264_live.m3u8
 #EXTINF:-1 tvg-name="Deluxe Rap" tvg-logo="https://deluxemusic.de/wp-content/uploads/sites/4/2023/01/DLX_RAP_LOGO_RGB-1.png" group-title="🎵 МУЗЫКА", Deluxe Rap
 #EXTGRP:🎵 МУЗЫКА
 http://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
-#EXTINF:-1 tvg-name="Deluxe Rock" tvg-logo="https://deluxemusic.de/wp-content/uploads/sites/4/2023/01/DLX_ROCK_LOGO_RGB-1.png" group-title="🎵 МУЗЫКА", Deluxe Rock
-#EXTGRP:🎵 МУЗЫКА
-http://sdn-global-live-streaming-packager-cache.3qsdn.com/65181/65181_264_live.m3u8
-#EXTINF:-1 tvg-name="Fresh HD" tvg-logo="http://epg.it999.ru/img/5606.png" group-title="🎵 МУЗЫКА", Fresh HD
-#EXTGRP:🎵 МУЗЫКА
-https://freshtv-live.ru/FreshTV/tracks-v1a1/index.m3u8?token=livestream
-#EXTINF:-1 tvg-name="Trace Urban HD" tvg-logo="https://trace.tv/trace-urban/wp-content/uploads/sites/17/2016/11/logo_urban.png" group-title="🎵 МУЗЫКА", Trace Urban HD
-#EXTGRP:🎵 МУЗЫКА
-https://lightning-traceurban-samsungau.amagi.tv/playlist1080p.m3u8
-#EXTINF:-1 tvg-name="V2BEAT TV" tvg-logo="https://www.vibee.tv/wp-content/uploads/2020/09/logo_v2beat_page_small_rev.jpg" group-title="🎵 МУЗЫКА", V2BEAT TV
-#EXTGRP:🎵 МУЗЫКА
-https://abr.de1se01.v2beat.live/playlist.m3u8
-#EXTINF:-1 tvg-name="Dancehits 80" tvg-logo="https://i.postimg.cc/HsvGnLG9/1.jpg" group-title="🎵 МУЗЫКА", Dancehits 80
-#EXTGRP:🎵 МУЗЫКА
-http://dancehits80.denvs.ru:8080/index.m3u8
 #EXTINF:-1 tvg-name="Kronehit HD" tvg-logo="https://cdn6.aptoide.com/imgs/c/1/0/c10c1c1c1ad27f57682ba610a5e319c0_icon.png" group-title="🎵 МУЗЫКА", Kronehit HD
 #EXTGRP:🎵 МУЗЫКА
 https://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
-#EXTINF:-1 tvg-name="Now 70's" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/NOW_70s.png/200px-NOW_70s.png" group-title="🎵 МУЗЫКА", Now 70's
-#EXTGRP:🎵 МУЗЫКА
-https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="МИР HD" tvg-logo="https://iptvx.one/picons/mir.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", МИР HD
 #EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
@@ -1888,9 +1846,6 @@ https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
 #EXTINF:-1 tvg-id="kinoxit" tvg-name="КИНОХИТ" tvg-logo="https://iptvx.one/picons/kinoxit.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", КИНОХИТ HD (Torrent TV)
 #EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
 http://127.0.0.1:6878/ace/getstream?id=f1fe45c8d5f58301c74dde7acaf4db13e497b586
-#EXTINF:-1 tvg-id="6627" tvg-name="Now 80's" tvg-logo="https://w7.pngwing.com/pngs/675/222/png-transparent-now-80-s-text-ad-now-that-s-what-i-call-the-80s-now-that-s-what-i-call-music-compilation-album-now-that-s-what-i-call-80s-party-flyer-party-80-s-miscellaneous-album-text.png" group-title="🎵 МУЗЫКА", Now 80's
-#EXTGRP:🎵 МУЗЫКА
-https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="tri-angela" tvg-name="ТРИ АНГЕЛА" tvg-logo="http://img.smotreshka.tv/image/aHR0cDovL2ltZy5iNjEyLnRpZ2h0dmlkZW8uY29tL2NoYW5uZWxzL3RyaV9hbmdlbGEucG5n" group-title="👀 РАЗНОЕ", ТРИ АНГЕЛА
 #EXTGRP:👀 РАЗНОЕ
 http://hls.tv.3angels.ru/stream/HQ.m3u8
@@ -2124,9 +2079,6 @@ http://moobl.ru/iptv/Oplot_1_hd.m3u8
 #EXTINF:-1 tvg-id="6744" tvg-name="Общественная Служба Новостей" tvg-logo="http://epg.it999.ru/img/6744.png" group-title="👀 РАЗНОЕ", Общественная Служба Новостей
 #EXTGRP:👀 РАЗНОЕ
 https://osnmedia.servicecdn.ru/streams/17603_88089/1080n/index.m3u8
-#EXTINF:-1  tvg-name="Now 90's" tvg-logo="https://e1.pngegg.com/pngimages/708/152/png-clipart-mon3y-set-now-90-s-decor.png" group-title="🎵 МУЗЫКА", Now 90's
-#EXTGRP:🎵 МУЗЫКА
-https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="extreme-sports" tvg-name="EXTREME SPORTS" tvg-logo="https://iptvx.one/picons/extreme-sports.png" group-title="🏅 СПОРТ", EXTREME SPORT (Torrent TV)
 #EXTGRP:🏅 СПОРТ
 http://127.0.0.1:6878/ace/getstream?id=73ff07648e367efebd94636047b07625f664a082
@@ -2309,9 +2261,6 @@ http://127.0.0.1:6878/ace/getstream?id=3cacfef48b11ea2a81282c4b49b3eac4d7cce501
 #EXTINF:-1 tvg-id="bcu-kinozal-prem-2" tvg-name="BCU КИНОЗАЛ PREMIERE 2 HD" tvg-logo="https://iptvx.one/picons/bcu-kinozal-prem-2.png" group-title="🎞️ КИНОЗАЛЫ", BCU КИНОЗАЛ PREMIERE 2 HD (Torrent TV)
 #EXTGRP:🎞️ КИНОЗАЛЫ
 http://127.0.0.1:6878/ace/getstream?id=d488e696aba7b6a2d3a8977d762bcf4eee1bfd07
-#EXTINF:-1  tvg-name="Музыка 1 International" tvg-logo="https://tv2free.ru/sites/default/files/styles/medium/public/tv-logo/tv-muzyka-1-international_1.jpg?itok=-hEgDHeA" group-title="🎵 МУЗЫКА", Музыка 1 International
-#EXTGRP:🎵 МУЗЫКА
-http://kino-1.catcast.tv/content/37745/index.m3u8
 #EXTINF:-1 tvg-id="dorama" tvg-name="ДОРАМА" tvg-logo="https://iptvx.one/picons/dorama.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", ДОРАМА
 #EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Dorama.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5NzYzNTAwMiwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MDMwMjAyLCJzZXNzaW9uX2lkIjoiMWRmNjkzMWIyMzBmZmVkZDUwZDdlNWI0MzlmMDVkMDciLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.0cZHKGxkbp3lCsAyxD3DdQFXZkESK8YpaYEBhO0dTtM
@@ -2697,9 +2646,6 @@ https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=VHS_Serial_H
 #EXTINF:-1 tvg-name="TV XXI" tvg-id="tvxxi" tvg-logo="https://epg.iptvx.one/picons/tvxxi.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", TV XXI
 #EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
 http://178.134.1.158:8081/TVXXI/index.m3u8
-#EXTINF:-1  tvg-name="Музыка 2 International" tvg-logo="https://tv2free.ru/sites/default/files/styles/medium/public/tv-logo/tv-muzyka-2-international.jpg?itok=QBzJqaoB" group-title="🎵 МУЗЫКА", Музыка 2 International
-#EXTGRP:🎵 МУЗЫКА
-http://kino-1.catcast.tv/content/37742/index.m3u8
 #EXTINF:-1 tvg-name="BCU HISTORY HD" tvg-logo="https://iptvx.one/picons/bcu-history.png" group-title="🎞️ КИНОЗАЛЫ", BCU HISTORY HD (Torrent TV)
 #EXTGRP:🎞️ КИНОЗАЛЫ
 http://127.0.0.1:6878/ace/getstream?id=21fcd8e73936b64435d07832c2d8382609f48d6d
