@@ -1516,7 +1516,7 @@ http://stream.mcquack.net/57/index.m3u8
 http://88.212.7.11/live/test_erox_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="playboy-tv" tvg-name="PLAYBOY TV" tvg-logo="https://karnei4.github.io/convert/Playboy_TV_(18).png" group-title="💘 ВЗРОСЛЫЕ", PLAYBOY TV
 #EXTGRP:💘 ВЗРОСЛЫЕ
-http://stream.mcquack.net/290/index.m3u8
+http://91.205.196.7:8000/play/a031
 #EXTINF:-1 tvg-id="brazzers-tv-europe" agerestriction="0" tvg-name="BRAZZERS TV HD" tvg-logo="https://epg.iptvx.one/picons/brazzers.png" group-title="💘 ВЗРОСЛЫЕ", BRAZZERS TV HD
 #EXTGRP:💘 ВЗРОСЛЫЕ
 http://88.212.7.11/live/test_brazzers_hd_hevc/playlist.m3u8
