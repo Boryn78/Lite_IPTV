@@ -2697,3 +2697,6 @@ http://stitch.teletarget.ru/vintera/movieseason/index.m3u8
 #EXTINF:-1 tvg-name="Советское кино" tvg-id="sovetskoe-kino" tvg-logo="https://www.tvigle.ru/media/channels/images/sovietmovie_500.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", СОВЕТСКОЕ КИНО
 #EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
+#EXTINF:-1 tvg-name="Классика кино" tvg-id="klassika-kino" tvg-logo="https://static.tildacdn.com/tild6665-3564-4161-a335-623161373939/_-1.jpg" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", КЛАССИКА КИНО
+#EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
+https://stitch.teletarget.ru/peerstv/movieclassic/index.m3u8
